@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<meta name="referrer" content="no-referrer">
+<title>חדר הסריקה · המסע של מייל אחד</title>
+<style>
+  :root{--ink:#020140;--blue:#3c65e3;--mint:#a2eb9a;--slate:#9aa3bd;--line:rgba(255,255,255,.14)}
+  *{box-sizing:border-box}
+  html,body{margin:0}
+  body{background:var(--ink);color:#fff;font-family:Assistant,"Segoe UI",system-ui,Arial,sans-serif;line-height:1.5}
+  .wrap{max-width:1100px;margin:0 auto;padding:0 24px}
+  header{padding-top:22px}
+  .eye{display:flex;align-items:center;gap:10px;font-size:15px;font-weight:800;letter-spacing:.04em;color:var(--mint)}
+  .eye i{width:10px;height:10px;border-radius:3px;background:var(--mint);transform:rotate(45deg);display:inline-block}
+  h1{margin:8px 0 0;font-size:30px;font-weight:800;line-height:1.15}
+  .sub{margin:6px 0 0;font-size:16px;color:var(--slate)}
+  main{padding-top:16px;padding-bottom:28px;display:flex;flex-direction:column;gap:16px}
+  .stage{background:#000;border-radius:16px;overflow:hidden;border:1px solid var(--line)}
+  video{display:block;width:100%;max-height:72vh;background:#000}
+  .chapters{display:flex;flex-wrap:wrap;gap:8px}
+  .chapters button{font:inherit;font-size:14px;font-weight:700;color:#fff;background:rgba(255,255,255,.06);
+    border:1px solid var(--line);border-radius:999px;padding:7px 14px 7px 12px;cursor:pointer;display:flex;align-items:center;gap:8px}
+  .chapters button .n{min-width:22px;height:22px;border-radius:50%;background:rgba(255,255,255,.12);
+    font-size:12px;font-weight:800;display:inline-flex;align-items:center;justify-content:center}
+  .chapters button .tm{font-size:12px;font-weight:600;color:var(--slate);direction:ltr}
+  .chapters button:hover{background:rgba(255,255,255,.1)}
+  .chapters button[aria-current="true"]{background:var(--mint);color:var(--ink);border-color:var(--mint)}
+  .chapters button[aria-current="true"] .n{background:var(--ink);color:var(--mint)}
+  .chapters button[aria-current="true"] .tm{color:var(--ink)}
+  .anchor{margin:4px 0 0;padding:14px 18px;border-radius:12px;background:rgba(162,235,154,.1);border:1px solid rgba(162,235,154,.35);
+    font-size:17px;font-weight:700}
+  .anchor b{color:var(--mint)}
+  h2{margin:18px 0 0;font-size:20px;font-weight:800}
+  h2 a{font-size:14px;font-weight:600;color:var(--slate);margin-inline-start:10px}
+  .tr{border-top:1px solid var(--line);padding:12px 0 2px}
+  .tr h3{margin:0;font-size:16px;font-weight:800;display:flex;flex-wrap:wrap;align-items:center;gap:8px}
+  .tr h3 span{color:var(--slate);font-weight:600}
+  .tr h3 button{font:inherit;font-size:13px;font-weight:700;direction:ltr;color:var(--mint);background:none;
+    border:1px solid rgba(162,235,154,.45);border-radius:6px;padding:1px 8px;cursor:pointer}
+  .tr p{margin:6px 0 10px;font-size:16px;color:#e7e9f3}
+  .tr.on h3{color:var(--mint)}
+  footer{padding-bottom:22px;color:var(--slate);font-size:13px}
+  @media (max-width:600px){
+    .wrap{padding:0 16px}
+    h1{font-size:24px}
+    .chapters button{font-size:13px;padding:6px 10px}
+  }
+</style>
+</head>
+<body>
+<header class="wrap">
+  <div class="eye"><i aria-hidden="true"></i><span>מגדל · חדר הסריקה</span></div>
+  <h1>המסע של מייל אחד</h1>
+  <p class="sub">איך מייל עם מסמכי תביעה הופך לתביעה, קופסה אחר קופסה. 3:53 דקות, עשרה פרקים.</p>
+</header>
+<main class="wrap">
+  <div class="stage"><video id="v" controls playsinline preload="metadata" src="film.mp4"></video></div>
+  <nav class="chapters" id="ch" aria-label="פרקים"></nav>
+  <p class="anchor">הסריקה והחילוץ הם <b>רק חלק קטן</b> מכל העבודה. ואת כל השאר, כל תהליך חדש צריך לבנות מחדש.</p>
+  <h2>תמליל הקריינות<a href="transcript.md">גם כקובץ טקסט</a></h2>
+  <div id="tr">
+<section class="tr" id="c1"><h3><button type="button" data-t="0">0:00</button> 1. פתיחה <span>· המפה של חדר הסריקה</span></h3><p>כל יום מגיעים לחדר הסריקה של מגדל אלפי מסמכים. בואו נראה מה באמת קורה למייל אחד. זו המפה של חדר הסריקה. למעלה, המערכות שכבר קיימות בארגון. באמצע, מה שקורה למייל בחדר הסריקה. ולמטה, האנשים שעושים את העבודה ביד.</p></section>
+<section class="tr" id="c2"><h3><button type="button" data-t="20.1">0:20</button> 2. לפני הפרויקט <span>· כשכל מייל עובר דרך אנשים</span></h3><p>לפני הפרויקט, כל מייל עם מסמכי תביעה, הגיע קודם לממפתח. הוא פתח כל מסמך, הבין מה הוא ושל מי, ותייק אותו. ואז מיישב פתח שוב את אותם מסמכים, והקליד את התביעה ביד. שני אנשים. אותו מייל. אותם מסמכים. אז מה צריך, כדי שכל זה יקרה לבד?</p></section>
+<section class="tr" id="c3"><h3><button type="button" data-t="45.5">0:45</button> 3. אחרי הפרויקט <span>· אותו מייל, קופסה אחר קופסה</span></h3><p>אחרי הפרויקט, זו אותה מפה. נכנסו אליה מנוע בינה מלאכותית, ולוגיקה עסקית שמקבלת החלטות. והקופסאות שהיו ידניות, הופכות לאוטומטיות. בואו נעקוב אחרי אותו מייל, קופסה אחר קופסה.</p></section>
+<section class="tr" id="c4"><h3><button type="button" data-t="62.9">1:02</button> 4. קליטת המייל <span>· איזה תהליך זה?</span></h3><p>קודם כל, המייל מתפרק לקבצים, וכולם מקבלים מספר אחד. המערכת מחכה שכל הקבצים יגיעו, ואז שואלת: איזה תהליך זה? תביעה, או הפקה? ושל איזה מוצר? רק כשיודעים את זה, אפשר להגיד למנוע מה לחפש.</p></section>
+<section class="tr" id="c5"><h3><button type="button" data-t="80.7">1:20</button> 5. מנוע AI <span>· מה כל מסמך, ומה כתוב בו?</span></h3><p>המנוע עושה דבר אחד, ועושה אותו טוב: מזהה כל מסמך, ושולף ממנו את הנתונים. זה שלב אחד, מתוך שנים עשר. כל השאר, זו לוגיקה עסקית, חיבורים בין מערכות, ובדיקות.</p></section>
+<section class="tr" id="c6"><h3><button type="button" data-t="96.4">1:36</button> 6. נתוני זיהוי <span>· הכול זוהה? של מי?</span></h3><p>עכשיו מגיעה הלוגיקה, עם שלוש שאלות. כל המסמכים זוהו? של מי המייל? והאם זו תביעה חדשה, או השלמה לתביעה שכבר קיימת? ארבעה מסמכים, והמנוע זיהה את כולם. אבל ההחלטה היא על המייל כולו, לא על מסמך בודד. מספיק דף ריק אחד, או מסמך שלא שייך לתביעה, וכל המייל חוזר לממפתח. ואז, השאלה הקשה באמת: של מי המייל הזה? מספר תביעה גובר על תעודת זהות. שניים מתוך שלושה שמות, מספיקים. וקבלה על שם ההורה, כשהתביעה היא על הילד, מתויקת לפי הילד. כל כלל כזה נכתב, נבדק, ותוקן מול הייצור.</p></section>
+<section class="tr" id="c7"><h3><button type="button" data-t="139.3">2:19</button> 7. תיוק ופתיחת תור <span>· לאן לתייק?</span></h3><p>כשיש תשובה לכל השאלות, המייל מתויק לבד, ונפתח תור במערכת התביעות. בלי ממפתח. את החלק הזה כבר בנינו, והוא רץ בייצור. וזה עובד. בפיילוט, תיקונים בלוגיקה הכפילו את שיעור המיילים שעוברים לבד. ובחודש הראשון בייצור, כמעט שליש מהמיילים תויקו ללא מגע יד אדם. עם טעות אחת, מתוך כמעט ארבעת אלפים.</p></section>
+<section class="tr" id="c8"><h3><button type="button" data-t="165.1">2:45</button> 8. הזנת נתוני התיק <span>· מה בדיוק נתבע?</span></h3><p>בקופסה הבאה, התביעה נכנסת למערכת מלאה, ולא ריקה. ובדרך, מה שהלקוח כתב במילים שלו, צריך להפוך לאחד ממאה עשרים ותשעה קודי אירוע.</p></section>
+<section class="tr" id="c9"><h3><button type="button" data-t="178.5">2:58</button> 9. טיפול בתיק <span>· מגיע ללקוח כסף?</span></h3><p>ואז בדיקות כיסוי, תקרות, קבלה כפולה, ומודל סיכונים. עד שהכסף יוצא, או שהתביעה מגיעה למיישב, עם הסבר.</p></section>
+<section class="tr" id="c10"><h3><button type="button" data-t="190.0">3:10</button> 10. סיום <span>· לכל תהליך, התאמות משלו</span></h3><p>הסריקה והחילוץ, הם רק חלק קטן מכל העבודה. וזה רק תהליך אחד. לכל תהליך עסקי בחדר הסריקה, יש מערכות תפעוליות משלו. לפעמים יש ביניהן חפיפה, ולפעמים אין בכלל. ולכל תהליך צריך לבנות לוגיקה חדשה, וחיבור חדש בין המנוע לשאר המערכות. הדבר היחיד שנשאר משותף, הוא היכולת לזהות מסמך, לסווג אותו, ולחלץ ממנו נתונים. וגם שם, כשתהליך צריך שדות חדשים, צריך להתאים גם את החילוץ. ואת כל השאר, כל תהליך חדש צריך לבנות מחדש.</p></section>
+  </div>
+</main>
+<footer class="wrap">חומר פנימי של מגדל, לצפייה בלבד. הדוגמאות בסרטון סינתטיות. גרסה 4, 29/11/2026.</footer>
+<script>
+(function(){
+  var CH = [{"n": 1, "name": "פתיחה", "q": "המפה של חדר הסריקה", "t": 0}, {"n": 2, "name": "לפני הפרויקט", "q": "כשכל מייל עובר דרך אנשים", "t": 20.1}, {"n": 3, "name": "אחרי הפרויקט", "q": "אותו מייל, קופסה אחר קופסה", "t": 45.5}, {"n": 4, "name": "קליטת המייל", "q": "איזה תהליך זה?", "t": 62.9}, {"n": 5, "name": "מנוע AI", "q": "מה כל מסמך, ומה כתוב בו?", "t": 80.7}, {"n": 6, "name": "נתוני זיהוי", "q": "הכול זוהה? של מי?", "t": 96.4}, {"n": 7, "name": "תיוק ופתיחת תור", "q": "לאן לתייק?", "t": 139.3}, {"n": 8, "name": "הזנת נתוני התיק", "q": "מה בדיוק נתבע?", "t": 165.1}, {"n": 9, "name": "טיפול בתיק", "q": "מגיע ללקוח כסף?", "t": 178.5}, {"n": 10, "name": "סיום", "q": "לכל תהליך, התאמות משלו", "t": 190.0}];
+  var v = document.getElementById('v'), nav = document.getElementById('ch'), cur = 0;
+  function mmss(t){ t=Math.floor(t); return Math.floor(t/60)+':'+('0'+(t%60)).slice(-2); }
+  CH.forEach(function(c){
+    var b=document.createElement('button');
+    b.type='button'; b.dataset.n=c.n; b.setAttribute('aria-current','false');
+    b.title=c.q;
+    b.innerHTML='<span class="n">'+c.n+'</span><span>'+c.name+'</span><span class="tm">'+mmss(c.t)+'</span>';
+    b.addEventListener('click', function(){ seek(c.t, true); });
+    nav.appendChild(b);
+  });
+  document.querySelectorAll('.tr h3 button').forEach(function(b){
+    b.addEventListener('click', function(){ seek(parseFloat(b.dataset.t), true); window.scrollTo({top:0,behavior:'smooth'}); });
+  });
+  function seek(t, play){
+    var go=function(){ v.currentTime=t+0.05; if(play) v.play().catch(function(){}); mark(); };
+    if (v.readyState>=1) go(); else v.addEventListener('loadedmetadata', go, {once:true});
+  }
+  function mark(){
+    var t=v.currentTime, n=1;
+    CH.forEach(function(c){ if(t>=c.t-0.01) n=c.n; });
+    if(n===cur) return; cur=n;
+    nav.querySelectorAll('button').forEach(function(b){ b.setAttribute('aria-current', +b.dataset.n===n ? 'true':'false'); });
+    document.querySelectorAll('.tr').forEach(function(s){ s.classList.toggle('on', s.id==='c'+n); });
+    if (location.hash !== '#c'+n) history.replaceState(null,'','#c'+n);
+  }
+  v.addEventListener('timeupdate', mark);
+  var m=/^#c(\d+)$/.exec(location.hash), c=m && CH.filter(function(x){return x.n===+m[1];})[0];
+  if (c) seek(c.t, false); else mark();
+})();
+</script>
+</body>
+</html>
